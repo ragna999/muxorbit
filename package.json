@@ -7,12 +7,12 @@
   "engines": { "node": ">=22.13" },
   "scripts": {
     "dev": "pnpm build && pnpm start",
-    "start": "tsx apps/api/src/server.ts",
+    "start": "node --import tsx apps/api/src/server.ts",
     "build": "vite build apps/web",
     "check": "tsc --noEmit",
     "test": "vitest run",
-    "test:browser": "tsx tests/browser.ts",
-    "orbit": "tsx scripts/orbit.ts"
+    "test:browser": "node --import tsx tests/browser.ts",
+    "orbit": "node --import tsx scripts/orbit.ts"
   },
   "dependencies": {
     "@muxorbit/sdk": "workspace:*",
