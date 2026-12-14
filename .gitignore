@@ -1,0 +1,17 @@
+node_modules/
+target/
+dist/
+.stellar/
+.soroban/
+.env*
+!.env.example
+*.sqlite*
+*.db*
+*.log
+*.tsbuildinfo
+.DS_Store
+test_snapshots/
+.local/
+coverage/
+playwright-report/
+test-results/
