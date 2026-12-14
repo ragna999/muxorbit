@@ -62,7 +62,7 @@ impl MuxVault {
         if amount > token.balance(&vault) {
             return Err(Error::InsufficientBalance);
         }
-        token.transfer(&vault, &policy.treasury.into(), &amount);
+        token.transfer(&vault, &policy.treasury, &amount);
         Ok(())
     }
 }
