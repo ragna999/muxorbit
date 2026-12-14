@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.29.0",
-  "engines": { "node": ">=22.13" },
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "dev": "pnpm build && pnpm start",
     "start": "node --import tsx apps/api/src/server.ts",
@@ -12,7 +14,9 @@
     "check": "tsc --noEmit",
     "test": "vitest run",
     "test:browser": "node --import tsx tests/browser.ts",
-    "orbit": "node --import tsx scripts/orbit.ts"
+    "orbit": "node --import tsx scripts/orbit.ts",
+    "build:hosted": "vite build apps/web --mode hosted --outDir dist-hosted",
+    "verify": "node --import tsx scripts/verify.ts"
   },
   "dependencies": {
     "@muxorbit/sdk": "workspace:*",

@@ -1,0 +1,22 @@
+{
+  "network": "testnet",
+  "invoice": {
+    "id": "9488392126079231734",
+    "ref": "INV-1047",
+    "label": "Browser receipt",
+    "created": 1797271077504,
+    "expires": 1797357477504,
+    "amount": "10000000"
+  },
+  "event": {
+    "id": "0026841342281826304-0000000000",
+    "hash": "b6bac3e0a35b269a414cdfa8d3cc3997acc94eca635c43c2bf821e22513f9e89",
+    "ledger": 6249487,
+    "time": 1797271088000,
+    "from": "GBZAHJQTYCCIFW6W2CU3UNHO5Q6U4MAKQ46STIM4BUZEZM3NSUHAINKJ",
+    "to": "CCPE5HNNO7KRB6ACEUU5FXNHEWB5DXESSIDMEWB6KKDMOQLP5C3UE2BG",
+    "mux": "9488392126079231734",
+    "amount": "10000000",
+    "direction": "in"
+  }
+}
